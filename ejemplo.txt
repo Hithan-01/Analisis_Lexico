@@ -1,0 +1,37 @@
+program class Mi_primer_ejemplo_00001
+    {
+         int i, j, k;
+         char c;
+         float  x = 3.5E-3;
+
+         k=1;   
+         do{         
+           for(i=1 ; i <= 10 ; i = i + 1)            /* comentario 1 */
+               {
+                printf("programa de ejemplo..");   
+                if( i == k )                                  /* comentario 2 */
+                 {
+                   j = j + 1;
+                   i = 3 * k + 2 / j;
+                  }
+/*               else
+                 {
+                   k=i%2;                                   /* comentario anidado   */                  
+                 }                  */
+               }       
+           } while(k < 8);    //Comentario sencillo
+    }
+
+a = 1.2
+b = 1.3E5
+c = 2.4E+2
+d = 0x4556ABCD
+e = 0x76a7d
+resultado = a + b * c - d / e
+if (resultado >= 100 && a != b) {
+    return resultado;
+}
+cadena = "Esta es una cadena de caracteres...."
+switch(i) { do { while(j < 10) { } } }
+x = 4E2
+y = 5E-3
